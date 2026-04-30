@@ -7,30 +7,26 @@ interface Project {
   link: string
 }
 
+const projectStack = ['React', 'TypeScript', 'ChakraUI', 'NodeJS', 'Vite'] as const
+
 const projects: Project[] = [
   {
     title: 'Инвестиционный Портфель',
     desc: 'Веб-приложение для отслеживания инвестиционного портфеля и структуры активов.',
-    stack: ['React', 'TypeScript', 'Vite'],
+    stack: [...projectStack],
     link: 'https://investor-portfolio-frontend.onrender.com/',
   },
   {
     title: 'DenisHub',
     desc: 'Видеохаб: каталог роликов с фильтрами по категориям и сортировкой, блок рекомендаций и личный кабинет с загрузкой контента.',
-    stack: ['React', 'TypeScript'],
+    stack: [...projectStack],
     link: 'https://denishub.onrender.com/',
   },
   {
-    title: 'Task Manager',
-    desc: 'Приложение для управления задачами с drag-and-drop и фильтрами.',
-    stack: ['React', 'Redux', 'Tailwind'],
-    link: '#',
-  },
-  {
-    title: 'Portfolio Template',
-    desc: 'Шаблон портфолио с анимациями и тёмной темой.',
-    stack: ['React', 'Framer Motion'],
-    link: '#',
+    title: 'Поддержатор',
+    desc: 'Веб-приложение для персонализированных открыток с поддержкой.',
+    stack: [...projectStack],
+    link: 'https://podderzhator.onrender.com/',
   },
 ]
 

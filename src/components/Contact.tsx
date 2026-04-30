@@ -10,17 +10,17 @@ function Contact() {
           Ищете frontend-разработчика? Напишите Денису — обсудим ваш проект.
         </p>
         <div className="contact-links">
-          <a href="mailto:hello@example.com" className="contact-link">
+          <a href="mailto:Den9055902096@gmail.com" className="contact-link">
             <span className="contact-icon">✉</span>
-            hello@example.com
+            Den9055902096@gmail.com
           </a>
-          <a href="https://t.me/username" target="_blank" rel="noopener noreferrer" className="contact-link">
+          <a href="https://t.me/DenisOlegovich1992" target="_blank" rel="noopener noreferrer" className="contact-link">
             <span className="contact-icon">✈</span>
-            Telegram
+            https://t.me/DenisOlegovich1992
           </a>
-          <a href="https://github.com/username" target="_blank" rel="noopener noreferrer" className="contact-link">
+          <a href="https://github.com/DenisOlegovich" target="_blank" rel="noopener noreferrer" className="contact-link">
             <span className="contact-icon">⌘</span>
-            GitHub
+            https://github.com/DenisOlegovich
           </a>
         </div>
       </div>

@@ -7,7 +7,7 @@ interface SkillGroup {
 
 const skills: SkillGroup[] = [
   { category: 'Frontend', items: ['React', 'TypeScript', 'JavaScript', 'Next.js', 'HTML5', 'CSS3'] },
-  { category: 'Стилизация', items: ['Tailwind', 'Styled Components', 'CSS Modules', 'SASS'] },
+  { category: 'Стилизация', items: ['Tailwind', 'Chakra UI', 'Styled Components', 'CSS Modules', 'SASS'] },
   { category: 'Инструменты', items: ['Vite', 'Webpack', 'Git', 'Figma', 'VS Code'] },
 ]
 
